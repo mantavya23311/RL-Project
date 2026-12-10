@@ -1,0 +1,4 @@
+numpy
+dynamixel-sdk
+pandas
+matplotlib

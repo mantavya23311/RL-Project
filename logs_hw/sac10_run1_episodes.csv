@@ -1,0 +1,11 @@
+label,episode,success,steps,seconds,final_dist_m,end_reason
+sac10,0,1,17,0.81,0.0153,reached
+sac10,1,1,21,1.03,0.0162,reached
+sac10,2,1,23,1.16,0.0176,reached
+sac10,3,1,28,1.51,0.0128,reached
+sac10,4,1,17,0.81,0.0177,reached
+sac10,5,1,37,1.91,0.0197,reached
+sac10,6,1,33,1.62,0.0191,reached
+sac10,7,1,20,1.01,0.0162,reached
+sac10,8,1,28,1.50,0.0197,reached
+sac10,9,1,54,2.68,0.0167,reached

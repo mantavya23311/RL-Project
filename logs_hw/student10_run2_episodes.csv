@@ -1,0 +1,5 @@
+label,episode,success,steps,seconds,final_dist_m,end_reason
+student10,0,1,15,0.71,0.0200,reached
+student10,1,1,18,0.86,0.0167,reached
+student10,2,1,24,1.27,0.0186,reached
+student10,3,1,18,0.86,0.0169,reached

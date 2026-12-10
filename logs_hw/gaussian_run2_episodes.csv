@@ -1,0 +1,2 @@
+label,episode,success,steps,seconds,final_dist_m,end_reason
+gaussian,0,1,16,0.81,0.0166,reached

@@ -1,0 +1,11 @@
+label,episode,success,steps,seconds,final_dist_m,end_reason
+gaussian10,0,1,17,0.81,0.0195,reached
+gaussian10,1,1,21,1.17,0.0152,reached
+gaussian10,2,1,25,1.21,0.0097,reached
+gaussian10,3,1,19,0.91,0.0165,reached
+gaussian10,4,1,13,0.61,0.0164,reached
+gaussian10,5,1,33,1.73,0.0185,reached
+gaussian10,6,1,35,1.71,0.0145,reached
+gaussian10,7,1,25,1.21,0.0181,reached
+gaussian10,8,1,30,1.51,0.0083,reached
+gaussian10,9,1,24,1.32,0.0193,reached

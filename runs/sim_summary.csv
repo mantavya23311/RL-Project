@@ -1,0 +1,6 @@
+,explore_paper_C,explore_paper_C,explore_p95_abs_delta_a,explore_p95_abs_delta_a,explore_max_abs_delta_a,explore_max_abs_delta_a,explore_qcmd_acc_rms,explore_qcmd_acc_rms,explore_qcmd_jerk_rms,explore_qcmd_jerk_rms,explore_success,explore_success,explore_collision,explore_collision,explore_final_dist_cm,explore_final_dist_cm,det_success,det_success,det_paper_C,det_paper_C,det_qcmd_jerk_rms,det_qcmd_jerk_rms
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+variant,,,,,,,,,,,,,,,,,,,,,,
+gaussian,6.124487005451813,,0.5316672600805755,,1.7618493437767029,,3.5683749181927946,,93.9813393475701,,1.0,,0.0,,1.7492043802201602,,1.0,,4.1825541716305175,,52.37213110328112,
+sac,21.738503815490112,,1.2412804275751115,,1.9413808584213257,,9.268435847934558,,303.5146307384841,,0.8317757009345794,,0.0,,2.8008728031112886,,0.7441860465116279,,5.964340040122265,,88.83490115223853,
+student_t,5.76835215123128,,0.4677049797028303,,1.8972427248954773,,3.271880035513198,,89.6254605588729,,0.9914893617021276,,0.0,,1.7918115981119513,,0.9920318725099602,,4.159985002009199,,57.72672488659006,
